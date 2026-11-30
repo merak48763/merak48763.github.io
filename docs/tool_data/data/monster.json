@@ -1,8 +1,8 @@
 {
   "last_update": {
     "version": "2026.611",
-    "sn": 14914,
-    "time": 1795101405
+    "sn": 14920,
+    "time": 1796016671
   },
   "monster": {
     "1": {
@@ -30604,6 +30604,24 @@
       "attribute": 2,
       "race": 5,
       "rarity": 6
+    },
+    "11320": {
+      "name": "永眠濁潭 ‧ 斯瓦弗尼爾",
+      "attribute": 1,
+      "race": 4,
+      "rarity": 6
+    },
+    "11321": {
+      "name": "燎火噬原 ‧ 格拉弗沃魯德",
+      "attribute": 2,
+      "race": 4,
+      "rarity": 6
+    },
+    "11322": {
+      "name": "凋零炙風 ‧ 維德佛爾尼爾",
+      "attribute": 2,
+      "race": 2,
+      "rarity": 7
     },
     "20001": {
       "name": "以諾"

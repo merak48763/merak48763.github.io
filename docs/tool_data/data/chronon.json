@@ -9845,6 +9845,186 @@
           }
         ]
       ]
+    },
+    {
+      "id": 68,
+      "series": 1,
+      "scid": 68,
+      "name": "永生的盡頭",
+      "nameEn": "At the End of Eternity",
+      "star": 2,
+      "maxLevel": 5,
+      "fpConsume": 2,
+      "instantSkill": [
+        [
+          {
+            "skill": 19,
+            "args": [
+              1
+            ]
+          }
+        ],
+        [
+          {
+            "skill": 19,
+            "args": [
+              1
+            ]
+          }
+        ],
+        [
+          {
+            "skill": 19,
+            "args": [
+              2
+            ]
+          }
+        ],
+        [
+          {
+            "skill": 19,
+            "args": [
+              2
+            ]
+          },
+          {
+            "skill": 21,
+            "args": [
+              2,
+              5
+            ]
+          },
+          {
+            "skill": 13,
+            "args": [
+              2,
+              4
+            ]
+          }
+        ],
+        [
+          {
+            "skill": 19,
+            "args": [
+              3
+            ]
+          },
+          {
+            "skill": 21,
+            "args": [
+              3,
+              5
+            ]
+          },
+          {
+            "skill": 13,
+            "args": [
+              3,
+              4
+            ]
+          }
+        ]
+      ],
+      "statusSkill": [
+        [
+          {
+            "skill": 14,
+            "args": [
+              5000000
+            ]
+          }
+        ],
+        [
+          {
+            "skill": 14,
+            "args": [
+              5000000
+            ]
+          }
+        ],
+        [
+          {
+            "skill": 14,
+            "args": [
+              5000000
+            ]
+          }
+        ],
+        [
+          {
+            "skill": 14,
+            "args": [
+              5000000
+            ]
+          }
+        ],
+        [
+          {
+            "skill": 14,
+            "args": [
+              10000000
+            ]
+          },
+          {
+            "skill": 43,
+            "args": []
+          }
+        ]
+      ],
+      "triggeredSkill": [
+        [
+          {
+            "skill": 20,
+            "args": [
+              4,
+              3
+            ]
+          }
+        ],
+        [
+          {
+            "skill": 20,
+            "args": [
+              4,
+              3
+            ]
+          }
+        ],
+        [
+          {
+            "skill": 20,
+            "args": [
+              4,
+              3
+            ]
+          }
+        ],
+        [
+          {
+            "skill": 20,
+            "args": [
+              4,
+              3
+            ]
+          }
+        ],
+        [
+          {
+            "skill": 20,
+            "args": [
+              4,
+              3
+            ]
+          },
+          {
+            "skill": 18,
+            "args": [
+              100,
+              1
+            ]
+          }
+        ]
+      ]
     }
   ],
   "series": [
