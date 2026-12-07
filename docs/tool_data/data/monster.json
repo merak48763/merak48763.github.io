@@ -1,8 +1,8 @@
 {
   "last_update": {
-    "version": "2026.611",
-    "sn": 14920,
-    "time": 1796016671
+    "version": "2026.700",
+    "sn": 14953,
+    "time": 1796635422
   },
   "monster": {
     "1": {
@@ -17819,6 +17819,12 @@
       "race": 8,
       "rarity": 6
     },
+    "2980": {
+      "name": "幽海御使 ‧ 拉法葉爾",
+      "attribute": 5,
+      "race": 5,
+      "rarity": 6
+    },
     "3001": {
       "name": "野望滅絕 ‧ 薩魯曼",
       "attribute": 5,
@@ -30622,6 +30628,96 @@
       "attribute": 2,
       "race": 2,
       "rarity": 7
+    },
+    "11323": {
+      "name": "村雨令音",
+      "attribute": 1,
+      "race": 1,
+      "rarity": 6
+    },
+    "11324": {
+      "name": "炎魔 ‧ 五河琴里",
+      "attribute": 2,
+      "race": 5,
+      "rarity": 6
+    },
+    "11325": {
+      "name": "五河士道",
+      "attribute": 3,
+      "race": 1,
+      "rarity": 6
+    },
+    "11326": {
+      "name": "鳶一折紙",
+      "attribute": 4,
+      "race": 1,
+      "rarity": 6
+    },
+    "11327": {
+      "name": "公主 ‧ 夜刀神十香",
+      "attribute": 5,
+      "race": 5,
+      "rarity": 6
+    },
+    "11328": {
+      "name": "隱居者 ‧ 四糸乃",
+      "attribute": 1,
+      "race": 5,
+      "rarity": 6
+    },
+    "11329": {
+      "name": "五河琴里",
+      "attribute": 2,
+      "race": 1,
+      "rarity": 6
+    },
+    "11330": {
+      "name": "夢魘 ‧ 時崎狂三",
+      "attribute": 5,
+      "race": 5,
+      "rarity": 6
+    },
+    "11331": {
+      "name": "危險魅約 ‧ 時崎狂三",
+      "attribute": 5,
+      "race": 5,
+      "rarity": 7
+    },
+    "11332": {
+      "name": "溯時悲願 ‧ 時崎狂三",
+      "attribute": 2,
+      "race": 5,
+      "rarity": 6
+    },
+    "11333": {
+      "name": "崇宮真那",
+      "attribute": 1,
+      "race": 1,
+      "rarity": 6
+    },
+    "11334": {
+      "name": "狂戰士 ‧ 八舞耶俱矢與八舞夕弦",
+      "attribute": 3,
+      "race": 5,
+      "rarity": 6
+    },
+    "11335": {
+      "name": "歌姬 ‧ 誘宵美九",
+      "attribute": 4,
+      "race": 5,
+      "rarity": 6
+    },
+    "11345": {
+      "name": "艾薩克 · 雷 · 貝拉姆 · 威斯考特",
+      "attribute": 5,
+      "race": 1,
+      "rarity": 7
+    },
+    "11348": {
+      "name": "邦德思基",
+      "attribute": 4,
+      "race": 7,
+      "rarity": 6
     },
     "20001": {
       "name": "以諾"

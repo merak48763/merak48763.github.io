@@ -13786,5 +13786,437 @@
       0,
       0
     ]
+  },
+  {
+    "owner": 11323,
+    "condition": 11325,
+    "conditionType": 2,
+    "ability": 20003,
+    "args": [
+      2,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "owner": 11323,
+    "condition": 11347,
+    "conditionType": 2,
+    "ability": 20005,
+    "args": [
+      1,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "owner": 11324,
+    "condition": 11325,
+    "conditionType": 2,
+    "ability": 20002,
+    "args": [
+      50,
+      5,
+      0,
+      0
+    ]
+  },
+  {
+    "owner": 11324,
+    "condition": 11333,
+    "conditionType": 2,
+    "ability": 20003,
+    "args": [
+      5,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "owner": 11325,
+    "condition": 11327,
+    "conditionType": 1,
+    "ability": 20005,
+    "args": [
+      1,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "owner": 11325,
+    "condition": 11329,
+    "conditionType": 2,
+    "ability": 20002,
+    "args": [
+      50,
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "owner": 11325,
+    "condition": 11333,
+    "conditionType": 2,
+    "ability": 20002,
+    "args": [
+      100,
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "owner": 11326,
+    "condition": 11325,
+    "conditionType": 2,
+    "ability": 20005,
+    "args": [
+      1,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "owner": 11326,
+    "condition": 11327,
+    "conditionType": 1,
+    "ability": 20003,
+    "args": [
+      4,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "owner": 11327,
+    "condition": 11325,
+    "conditionType": 2,
+    "ability": 20002,
+    "args": [
+      100,
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "owner": 11327,
+    "condition": 11326,
+    "conditionType": 1,
+    "ability": 20002,
+    "args": [
+      100,
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "owner": 11328,
+    "condition": 11336,
+    "conditionType": 2,
+    "ability": 20002,
+    "args": [
+      40,
+      4,
+      0,
+      0
+    ]
+  },
+  {
+    "owner": 11328,
+    "condition": 11325,
+    "conditionType": 2,
+    "ability": 20003,
+    "args": [
+      4,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "owner": 11329,
+    "condition": 11325,
+    "conditionType": 2,
+    "ability": 20002,
+    "args": [
+      100,
+      2,
+      0,
+      0
+    ]
+  },
+  {
+    "owner": 11329,
+    "condition": 11323,
+    "conditionType": 2,
+    "ability": 20006,
+    "args": [
+      2,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "owner": 11330,
+    "condition": 11331,
+    "conditionType": 2,
+    "ability": 20003,
+    "args": [
+      3,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "owner": 11330,
+    "condition": 11332,
+    "conditionType": 2,
+    "ability": 20006,
+    "args": [
+      3,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "owner": 11331,
+    "condition": 11330,
+    "conditionType": 1,
+    "ability": 20003,
+    "args": [
+      3,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "owner": 11331,
+    "condition": 11332,
+    "conditionType": 2,
+    "ability": 20003,
+    "args": [
+      3,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "owner": 11332,
+    "condition": 11330,
+    "conditionType": 1,
+    "ability": 20002,
+    "args": [
+      100,
+      3,
+      0,
+      0
+    ]
+  },
+  {
+    "owner": 11332,
+    "condition": 11331,
+    "conditionType": 2,
+    "ability": 20003,
+    "args": [
+      3,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "owner": 11333,
+    "condition": 11325,
+    "conditionType": 1,
+    "ability": 20002,
+    "args": [
+      100,
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "owner": 11334,
+    "condition": 11325,
+    "conditionType": 2,
+    "ability": 20002,
+    "args": [
+      100,
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "owner": 11335,
+    "condition": 11325,
+    "conditionType": 1,
+    "ability": 20003,
+    "args": [
+      1,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "owner": 11336,
+    "condition": 11328,
+    "conditionType": 2,
+    "ability": 20003,
+    "args": [
+      1,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "owner": 11336,
+    "condition": 11325,
+    "conditionType": 2,
+    "ability": 20005,
+    "args": [
+      1,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "owner": 11337,
+    "condition": 11328,
+    "conditionType": 1,
+    "ability": 20003,
+    "args": [
+      2,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "owner": 11337,
+    "condition": 11325,
+    "conditionType": 1,
+    "ability": 20006,
+    "args": [
+      2,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "owner": 11338,
+    "condition": 11325,
+    "conditionType": 2,
+    "ability": 20006,
+    "args": [
+      1,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "owner": 11338,
+    "condition": 11326,
+    "conditionType": 1,
+    "ability": 20003,
+    "args": [
+      2,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "owner": 11339,
+    "condition": 11325,
+    "conditionType": 2,
+    "ability": 20002,
+    "args": [
+      100,
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "owner": 11340,
+    "condition": 11325,
+    "conditionType": 2,
+    "ability": 20002,
+    "args": [
+      100,
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "owner": 11342,
+    "condition": 11325,
+    "conditionType": 2,
+    "ability": 20003,
+    "args": [
+      3,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "owner": 11346,
+    "condition": 11325,
+    "conditionType": 2,
+    "ability": 20002,
+    "args": [
+      100,
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "owner": 11347,
+    "condition": 11325,
+    "conditionType": 2,
+    "ability": 20003,
+    "args": [
+      3,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "owner": 11347,
+    "condition": 11327,
+    "conditionType": 1,
+    "ability": 20002,
+    "args": [
+      100,
+      1,
+      0,
+      0
+    ]
   }
 ]
