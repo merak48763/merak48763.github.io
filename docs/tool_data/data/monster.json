@@ -1,8 +1,8 @@
 {
   "last_update": {
-    "version": "2026.700",
-    "sn": 14953,
-    "time": 1796635422
+    "version": "2026.701",
+    "sn": 14963,
+    "time": 1796904481
   },
   "monster": {
     "1": {
@@ -30706,6 +30706,36 @@
       "attribute": 4,
       "race": 5,
       "rarity": 6
+    },
+    "11336": {
+      "name": "魔女 ‧ 七罪",
+      "attribute": 3,
+      "race": 5,
+      "rarity": 6
+    },
+    "11337": {
+      "name": "成熟魔女 ‧ 七罪",
+      "attribute": 3,
+      "race": 5,
+      "rarity": 6
+    },
+    "11338": {
+      "name": "天使 ‧ 鳶一折紙",
+      "attribute": 4,
+      "race": 5,
+      "rarity": 7
+    },
+    "11339": {
+      "name": "修女 ‧ 本條二亞",
+      "attribute": 5,
+      "race": 5,
+      "rarity": 6
+    },
+    "11340": {
+      "name": "反轉靈裝 ‧ 鳶一折紙",
+      "attribute": 5,
+      "race": 5,
+      "rarity": 7
     },
     "11345": {
       "name": "艾薩克 · 雷 · 貝拉姆 · 威斯考特",
