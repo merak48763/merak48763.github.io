@@ -14172,6 +14172,30 @@
     ]
   },
   {
+    "owner": 11341,
+    "condition": 11344,
+    "conditionType": 2,
+    "ability": 20002,
+    "args": [
+      100,
+      2,
+      0,
+      0
+    ]
+  },
+  {
+    "owner": 11341,
+    "condition": 11345,
+    "conditionType": 2,
+    "ability": 20006,
+    "args": [
+      2,
+      0,
+      0,
+      0
+    ]
+  },
+  {
     "owner": 11342,
     "condition": 11325,
     "conditionType": 2,
@@ -14179,6 +14203,42 @@
     "args": [
       3,
       0,
+      0,
+      0
+    ]
+  },
+  {
+    "owner": 11343,
+    "condition": 11345,
+    "conditionType": 2,
+    "ability": 20002,
+    "args": [
+      100,
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "owner": 11344,
+    "condition": 11341,
+    "conditionType": 2,
+    "ability": 20002,
+    "args": [
+      100,
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "owner": 11345,
+    "condition": 11341,
+    "conditionType": 1,
+    "ability": 20002,
+    "args": [
+      100,
+      1,
       0,
       0
     ]

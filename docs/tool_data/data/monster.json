@@ -1,8 +1,8 @@
 {
   "last_update": {
     "version": "2026.701",
-    "sn": 14963,
-    "time": 1796904481
+    "sn": 14969,
+    "time": 1797503694
   },
   "monster": {
     "1": {
@@ -30736,6 +30736,24 @@
       "attribute": 5,
       "race": 5,
       "rarity": 7
+    },
+    "11341": {
+      "name": "艾蓮 ‧ 米拉 ‧ 梅瑟斯",
+      "attribute": 1,
+      "race": 1,
+      "rarity": 6
+    },
+    "11342": {
+      "name": "星宮 ‧ 星宮六喰",
+      "attribute": 4,
+      "race": 5,
+      "rarity": 6
+    },
+    "11343": {
+      "name": "妮貝兒珂爾",
+      "attribute": 5,
+      "race": 5,
+      "rarity": 6
     },
     "11345": {
       "name": "艾薩克 · 雷 · 貝拉姆 · 威斯考特",
