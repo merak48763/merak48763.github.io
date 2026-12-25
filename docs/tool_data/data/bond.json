@@ -14187,7 +14187,7 @@
     "owner": 11341,
     "condition": 11345,
     "conditionType": 2,
-    "ability": 20006,
+    "ability": 20005,
     "args": [
       2,
       0,
@@ -14232,6 +14232,18 @@
     ]
   },
   {
+    "owner": 11344,
+    "condition": 11345,
+    "conditionType": 2,
+    "ability": 20002,
+    "args": [
+      100,
+      1,
+      0,
+      0
+    ]
+  },
+  {
     "owner": 11345,
     "condition": 11341,
     "conditionType": 1,
@@ -14239,6 +14251,18 @@
     "args": [
       100,
       1,
+      0,
+      0
+    ]
+  },
+  {
+    "owner": 11345,
+    "condition": 11344,
+    "conditionType": 2,
+    "ability": 20003,
+    "args": [
+      3,
+      0,
       0,
       0
     ]
